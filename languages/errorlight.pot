@@ -1,0 +1,1420 @@
+# Copyright (C) 2026 E3pr0m
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ErrorLight 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/errorlight\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-21T08:31:13+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: errorlight\n"
+
+#. Plugin Name of the plugin
+#: errorlight.php
+#: errorlight.php:808
+#: errorlight.php:809
+msgid "ErrorLight"
+msgstr ""
+
+#. Description of the plugin
+#: errorlight.php
+msgid "Read the PHP and WordPress error logs, see which errors matter, and turn debug logging on and off from a panel, without editing files."
+msgstr ""
+
+#. Author of the plugin
+#: errorlight.php
+msgid "E3pr0m"
+msgstr ""
+
+#. Author URI of the plugin
+#: errorlight.php
+msgid "https://www.e3pr0m.com"
+msgstr ""
+
+#: errorlight.php:60
+msgid "Fatal error"
+msgstr ""
+
+#: errorlight.php:61
+msgid "PHP stopped running a request, so the page or feature that was running may have failed."
+msgstr ""
+
+#: errorlight.php:65
+msgid "Parse error"
+msgstr ""
+
+#: errorlight.php:66
+msgid "PHP could not read a file because of a syntax mistake in its code."
+msgstr ""
+
+#: errorlight.php:70
+msgid "Database error"
+msgstr ""
+
+#: errorlight.php:71
+msgid "A database query failed or reported a problem."
+msgstr ""
+
+#: errorlight.php:75
+msgid "Warning"
+msgstr ""
+
+#: errorlight.php:76
+msgid "Something went wrong, but PHP kept running. It may or may not affect the site."
+msgstr ""
+
+#: errorlight.php:80
+msgid "Notice"
+msgstr ""
+
+#: errorlight.php:81
+msgid "A minor issue in the code, normally harmless on its own."
+msgstr ""
+
+#: errorlight.php:85
+msgid "Deprecated"
+msgstr ""
+
+#: errorlight.php:86
+msgid "The code uses something that is planned to stop working in a future version."
+msgstr ""
+
+#: errorlight.php:90
+msgid "Unclassified"
+msgstr ""
+
+#: errorlight.php:91
+msgid "ErrorLight did not recognize the type of this entry."
+msgstr ""
+
+#: errorlight.php:106
+msgid "Serious problems"
+msgstr ""
+
+#: errorlight.php:107
+msgid "Something failed or stopped running. Look at these first."
+msgstr ""
+
+#: errorlight.php:113
+msgid "Warnings"
+msgstr ""
+
+#: errorlight.php:114
+msgid "Something went wrong, but the site kept running."
+msgstr ""
+
+#: errorlight.php:120
+msgid "Minor notes"
+msgstr ""
+
+#: errorlight.php:121
+msgid "Small remarks, things that will change in future versions, and entries ErrorLight could not sort."
+msgstr ""
+
+#. translators: %s: where PHP sends its errors, the value of its error_log setting, e.g. /dev/stderr
+#: errorlight.php:196
+#, php-format
+msgid "PHP sends its errors to %s, which is not a file (usually they end up in the server’s own log): there is no file to read."
+msgstr ""
+
+#: errorlight.php:200
+msgid "PHP sends its errors to the system log (syslog), which is not a file: there is no file to read."
+msgstr ""
+
+#. translators: %s: path of the PHP error log set in php.ini
+#: errorlight.php:204
+#, php-format
+msgid "PHP is set to write its errors to %s, but that folder does not exist or PHP cannot write to it, so the file will never be created."
+msgstr ""
+
+#: errorlight.php:208
+msgid "PHP error logging is turned off (log_errors), so PHP does not record its errors anywhere: there is no log to read."
+msgstr ""
+
+#: errorlight.php:210
+msgid "PHP is not set to write its errors to a file: there is no file to read."
+msgstr ""
+
+#: errorlight.php:212
+msgid "The WordPress debug.log still records the errors WordPress can see."
+msgstr ""
+
+#: errorlight.php:219
+msgid "How can I get a PHP error log?"
+msgstr ""
+
+#: errorlight.php:220
+msgid "If your hosting lets you change PHP settings (in the hosting panel, in php.ini or in a .user.ini file), set these two lines, with a path that PHP can write to and that is outside your website folder. Some hosts do not allow it: ask them."
+msgstr ""
+
+#: errorlight.php:269
+msgid "WordPress debug.log"
+msgstr ""
+
+#: errorlight.php:270
+msgid "ErrorLight protected debug.log"
+msgstr ""
+
+#: errorlight.php:271
+msgid "PHP error_log"
+msgstr ""
+
+#. translators: %s: PHP memory limit, e.g. "64 MB"
+#: errorlight.php:753
+#, php-format
+msgid "There is not enough free PHP memory (limit: %s) to read the log safely, so ErrorLight does not load it."
+msgstr ""
+
+#. translators: 1: PHP memory limit, 2: log size that can be loaded, 3: usual log size limit
+#: errorlight.php:759
+#, php-format
+msgid "Your PHP memory limit (%1$s) leaves room for about %2$s of log at a time, less than the usual %3$s. ErrorLight lowers its limit so it does not run out of memory."
+msgstr ""
+
+#: errorlight.php:767
+msgid "How to get more memory"
+msgstr ""
+
+#. translators: 1: PHP constant line, 2: file name, 3: comment text found in that file
+#: errorlight.php:772
+#, php-format
+msgid "In the %2$s file, in the site root, add the line %1$s above the line that says \"%3$s\". Take a backup of the file first."
+msgstr ""
+
+#. translators: 1: php.ini setting, 2: file name
+#: errorlight.php:781
+#, php-format
+msgid "Or raise it in the PHP settings: many hosting control panels have a \"PHP settings\" or \"PHP version\" page with a memory limit field. On your own server, set %1$s in %2$s."
+msgstr ""
+
+#: errorlight.php:786
+msgid "If neither works, your hosting plan probably caps the memory. Ask your hosting provider's support to raise the PHP \"memory_limit\" to at least 256M, or ask the person who manages the site."
+msgstr ""
+
+#: errorlight.php:788
+msgid "Changing WP_MEMORY_LIMIT cannot exceed the cap set by the host. Reload this page afterwards to see the new limit."
+msgstr ""
+
+#: errorlight.php:828
+msgid "PHP ran out of memory while running something."
+msgstr ""
+
+#: errorlight.php:829
+msgid "Something took too long to run, so PHP stopped it."
+msgstr ""
+
+#: errorlight.php:830
+msgid "The code tried to use a function that does not exist. This often happens when a plugin or theme is missing, disabled or out of date."
+msgstr ""
+
+#: errorlight.php:831
+msgid "The code tried to use a class that was not found. This often happens when a plugin or theme is missing, disabled or out of date."
+msgstr ""
+
+#: errorlight.php:832
+msgid "The code used a value that was never set."
+msgstr ""
+
+#: errorlight.php:833
+msgid "Something printed text before WordPress could send the page headers."
+msgstr ""
+
+#: errorlight.php:834
+msgid "A plugin or theme loaded its translations too early."
+msgstr ""
+
+#: errorlight.php:835
+msgid "The code tried to open a file that is missing or cannot be read."
+msgstr ""
+
+#: errorlight.php:836
+msgid "The code looked for a database table that does not exist."
+msgstr ""
+
+#: errorlight.php:837
+msgid "The connection to the database was lost."
+msgstr ""
+
+#: errorlight.php:838
+msgid "The database refused the login details it was given."
+msgstr ""
+
+#: errorlight.php:881
+msgid "Out of memory"
+msgstr ""
+
+#: errorlight.php:885
+msgid "Took too long"
+msgstr ""
+
+#: errorlight.php:889
+msgid "Something not set or missing"
+msgstr ""
+
+#: errorlight.php:893
+msgid "Text printed too early"
+msgstr ""
+
+#: errorlight.php:897
+msgid "File not found"
+msgstr ""
+
+#: errorlight.php:901
+msgid "Missing database table"
+msgstr ""
+
+#: errorlight.php:905
+msgid "Translations loaded too early"
+msgstr ""
+
+#: errorlight.php:909
+msgid "Database connection failed"
+msgstr ""
+
+#: errorlight.php:913
+msgid "Method called on an empty value"
+msgstr ""
+
+#: errorlight.php:917
+msgid "Database connection lost"
+msgstr ""
+
+#: errorlight.php:921
+msgid "Database login refused"
+msgstr ""
+
+#: errorlight.php:1040
+msgid "WordPress itself (a core file)"
+msgstr ""
+
+#. translators: %s: plugin name
+#: errorlight.php:1059
+#, php-format
+msgid "Plugin: %s"
+msgstr ""
+
+#. translators: %s: theme name
+#: errorlight.php:1071
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#. translators: %s: must-use plugin folder or file name
+#: errorlight.php:1075
+#, php-format
+msgid "Must-use plugin: %s"
+msgstr ""
+
+#. translators: %s: time elapsed, e.g. "5 minutes"
+#: errorlight.php:1169
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#. translators: 1: size of the chosen period, 2: most ErrorLight loads at once
+#: errorlight.php:1187
+#, php-format
+msgid "This period is too big to show (about %1$s). The most ErrorLight loads at once is %2$s. Choose fewer days."
+msgstr ""
+
+#. translators: 1: size of the chosen period, 2: most ErrorLight loads at once
+#: errorlight.php:1194
+#, php-format
+msgid "This period is small enough to show (about %1$s). The most ErrorLight loads at once is %2$s."
+msgstr ""
+
+#: errorlight.php:1509
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: errorlight.php:1549
+msgid "Read your WordPress error logs and see what each message means."
+msgstr ""
+
+#: errorlight.php:1559
+msgid "Which log do you want to read?"
+msgstr ""
+
+#: errorlight.php:1559
+msgid "Pick the log you want to look at. You can also download it or send an excerpt by e-mail."
+msgstr ""
+
+#: errorlight.php:1560
+msgid "Log files"
+msgstr ""
+
+#. translators: %s: log name
+#: errorlight.php:1581
+#, php-format
+msgid "%s — merged with the debug.log"
+msgstr ""
+
+#. translators: %s: log name
+#: errorlight.php:1587
+#, php-format
+msgid "%s — not available"
+msgstr ""
+
+#. translators: %s: log name
+#: errorlight.php:1593
+#, php-format
+msgid "%s — cannot be read"
+msgstr ""
+
+#. translators: %s: log name
+#: errorlight.php:1600
+#, php-format
+msgid "%s — not created yet"
+msgstr ""
+
+#: errorlight.php:1613
+msgid "PHP’s error log is written to the same file as the WordPress debug.log (WordPress does this while logging is on), so you read both in the debug.log."
+msgstr ""
+
+#: errorlight.php:1617
+msgid "ErrorLight protected debug.log is the WordPress debug log (the one WP_DEBUG_LOG writes), kept in a protected place."
+msgstr ""
+
+#: errorlight.php:1620
+msgid "A log marked “not created yet” does not exist: WordPress and PHP (if available) create their logs when the first message is written to them."
+msgstr ""
+
+#. translators: 1: log name, 2: file path
+#: errorlight.php:1634
+#, php-format
+msgid "%1$s (%2$s): the file exists, but PHP cannot read it. Check its permissions."
+msgstr ""
+
+#: errorlight.php:1647
+msgid "Nothing to read yet"
+msgstr ""
+
+#: errorlight.php:1650
+msgid "Logging is on, but no log file has been created yet. Repeat the action that causes the problem, then reload this page."
+msgstr ""
+
+#: errorlight.php:1651
+msgid "No log file exists yet. Turn logging on in the box above, repeat the action that causes the problem, then reload this page."
+msgstr ""
+
+#: errorlight.php:1653
+msgid "WordPress only writes debug.log while logging is on, and PHP only writes its own log if your server is set up to do so."
+msgstr ""
+
+#: errorlight.php:1662
+#: errorlight.php:1866
+#: errorlight.php:1881
+#: errorlight.php:1888
+msgid "The log file could not be read."
+msgstr ""
+
+#. translators: %s: log name, e.g. "PHP error_log"
+#: errorlight.php:1712
+#, php-format
+msgid "You are reading: %s"
+msgstr ""
+
+#: errorlight.php:1716
+msgid "This is WordPress’s own debug.log, saved by ErrorLight in its own folder inside uploads."
+msgstr ""
+
+#. translators: 1: file size, 2: last modified date and time
+#: errorlight.php:1721
+#, php-format
+msgid "%1$s · last modified %2$s"
+msgstr ""
+
+#: errorlight.php:1757
+msgid "Which period do you want to see?"
+msgstr ""
+
+#: errorlight.php:1757
+msgid "Choose which days of the log you want to look at."
+msgstr ""
+
+#: errorlight.php:1763
+msgid "All viewable entries"
+msgstr ""
+
+#: errorlight.php:1768
+msgid "Last day in the log"
+msgstr ""
+
+#: errorlight.php:1779
+msgid "Last 7 days in the log"
+msgstr ""
+
+#: errorlight.php:1797
+msgid "Quick choices"
+msgstr ""
+
+#: errorlight.php:1802
+msgid "Click again to go back to all viewable entries"
+msgstr ""
+
+#: errorlight.php:1808
+msgid "Pick your own dates"
+msgstr ""
+
+#: errorlight.php:1812
+msgid "From"
+msgstr ""
+
+#: errorlight.php:1814
+msgid "To"
+msgstr ""
+
+#: errorlight.php:1816
+msgid "Show these dates"
+msgstr ""
+
+#: errorlight.php:1819
+msgid "Clear dates"
+msgstr ""
+
+#. translators: 1: first date in the log, 2: last date in the log
+#: errorlight.php:1826
+#, php-format
+msgid "This log covers %1$s to %2$s."
+msgstr ""
+
+#: errorlight.php:1833
+msgid "Why can't I load everything at once?"
+msgstr ""
+
+#: errorlight.php:1834
+msgid "Very large logs can make the page slow or run out of memory, so ErrorLight only loads a limited amount at a time. Dates are the ones written in the log (usually UTC), not your site time."
+msgstr ""
+
+#. translators: %s: size limit, e.g. "2 MB"
+#: errorlight.php:1838
+#, php-format
+msgid "A period can load at most %s of log."
+msgstr ""
+
+#. translators: 1: average log growth per day, 2: size limit
+#: errorlight.php:1845
+#, php-format
+msgid "On average it grows about %1$s per day, more than the %2$s limit: some single days may be too large to load."
+msgstr ""
+
+#. translators: 1: average log growth per day, 2: number of days, 3: size limit
+#: errorlight.php:1852
+#, php-format
+msgid "On average it grows about %1$s per day, so ranges of about %2$s days or less stay under the %3$s limit."
+msgstr ""
+
+#: errorlight.php:1860
+msgid "This log has no dates ErrorLight can read, so only its latest part can be shown."
+msgstr ""
+
+#. translators: %s: size of the whole log file
+#: errorlight.php:1900
+#, php-format
+msgid "This log is large (%s), so only its most recent part is shown. Pick a period above to look at older days."
+msgstr ""
+
+#: errorlight.php:1910
+msgid "There are no entries in this range."
+msgstr ""
+
+#: errorlight.php:1910
+msgid "The log file is empty: nothing has been recorded in it yet."
+msgstr ""
+
+#. translators: %s: number of serious problems
+#: errorlight.php:2022
+#, php-format
+msgid "%s serious problem"
+msgid_plural "%s serious problems"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of warnings
+#: errorlight.php:2025
+#, php-format
+msgid "%s warning"
+msgid_plural "%s warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of minor notes
+#: errorlight.php:2028
+#, php-format
+msgid "%s minor note"
+msgid_plural "%s minor notes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: errorlight.php:2033
+msgid "Which entries do you want to see?"
+msgstr ""
+
+#: errorlight.php:2033
+msgid "Narrow down the list below by type, by message or by where it comes from."
+msgstr ""
+
+#. translators: %s: counts, e.g. "2 serious problems, 14 warnings, 1,402 minor notes"
+#: errorlight.php:2038
+#, php-format
+msgid "In the part of the log shown: %s."
+msgstr ""
+
+#: errorlight.php:2089
+msgid "Copy a summary for support"
+msgstr ""
+
+#: errorlight.php:2090
+msgid "Asking someone for help? Copy one of these summaries and paste it into your message."
+msgstr ""
+
+#: errorlight.php:2093
+msgid "Safe summary (recommended)"
+msgstr ""
+
+#: errorlight.php:2094
+msgid "Counts, versions and the most repeated messages. File paths, web addresses, e-mail addresses and IP addresses are removed automatically, but please read it before you share it."
+msgstr ""
+
+#: errorlight.php:2096
+#: errorlight.php:2101
+#: errorlight.php:2497
+#: errorlight.php:2498
+msgid "Copy"
+msgstr ""
+
+#: errorlight.php:2096
+#: errorlight.php:2101
+#: errorlight.php:2497
+msgid "Copied"
+msgstr ""
+
+#: errorlight.php:2096
+#: errorlight.php:2101
+#: errorlight.php:2497
+msgid "Press Ctrl+C to copy"
+msgstr ""
+
+#: errorlight.php:2098
+msgid "Complete summary"
+msgstr ""
+
+#: errorlight.php:2099
+msgid "Includes personal data."
+msgstr ""
+
+#: errorlight.php:2099
+msgid "It adds the latest entries exactly as written in the log. They can contain file paths, web addresses, e-mail addresses or IP addresses. Share it only with people you trust."
+msgstr ""
+
+#: errorlight.php:2125
+msgid "Filter by exact type"
+msgstr ""
+
+#: errorlight.php:2158
+msgid "Search in “What happened”"
+msgstr ""
+
+#: errorlight.php:2159
+msgid "e.g. memory, undefined, table"
+msgstr ""
+
+#: errorlight.php:2160
+msgid "Search in “Reported in”"
+msgstr ""
+
+#: errorlight.php:2161
+msgid "e.g. a plugin or theme name"
+msgstr ""
+
+#: errorlight.php:2167
+msgid "Search"
+msgstr ""
+
+#: errorlight.php:2168
+msgid "You can use one field or both. They only search the part of the log loaded above."
+msgstr ""
+
+#. translators: %s: keyword that will be searched for
+#: errorlight.php:2273
+msgid "Click again to remove this search"
+msgstr ""
+
+#. translators: %s: keyword that will be searched for
+#: errorlight.php:2273
+#, php-format
+msgid "Search “What happened” for “%s”"
+msgstr ""
+
+#: errorlight.php:2299
+msgid "Most repeated messages (search “What happened”):"
+msgstr ""
+
+#: errorlight.php:2300
+msgid "Known problems (search “What happened”):"
+msgstr ""
+
+#. translators: %s: text searched for
+#: errorlight.php:2305
+#, php-format
+msgid "what happened: “%s”"
+msgstr ""
+
+#. translators: %s: text searched for in the "Reported in" column
+#: errorlight.php:2321
+#, php-format
+msgid "reported in: “%s”"
+msgstr ""
+
+#: errorlight.php:2329
+msgid "one repeated message"
+msgstr ""
+
+#. translators: 1: active filters, e.g. "Warnings, Plugin: Akismet", 2: number of matching entries
+#: errorlight.php:2349
+#, php-format
+msgid "Showing only: %1$s (%2$s entries)."
+msgstr ""
+
+#: errorlight.php:2365
+msgid "Show all"
+msgstr ""
+
+#: errorlight.php:2369
+msgid "Nothing found in the part of the log shown. Try another period or clear the filters."
+msgstr ""
+
+#: errorlight.php:2415
+msgid "Every entry of this message is listed."
+msgstr ""
+
+#: errorlight.php:2416
+#: errorlight.php:2419
+msgid "Group identical messages"
+msgstr ""
+
+#: errorlight.php:2418
+msgid "Every entry is listed."
+msgstr ""
+
+#: errorlight.php:2421
+msgid "Identical messages are shown once, with how many times they appear."
+msgstr ""
+
+#: errorlight.php:2422
+msgid "Show every entry"
+msgstr ""
+
+#: errorlight.php:2429
+msgid "Level"
+msgstr ""
+
+#: errorlight.php:2430
+msgid "When"
+msgstr ""
+
+#: errorlight.php:2431
+msgid "What happened"
+msgstr ""
+
+#: errorlight.php:2432
+msgid "Reported in"
+msgstr ""
+
+#. translators: %s: date and time of the first occurrence
+#: errorlight.php:2455
+#, php-format
+msgid "First seen: %s"
+msgstr ""
+
+#: errorlight.php:2475
+msgid "Click again to remove this filter"
+msgstr ""
+
+#: errorlight.php:2475
+msgid "Show only the entries from this source"
+msgstr ""
+
+#: errorlight.php:2480
+msgid "Several sources"
+msgstr ""
+
+#. translators: %s: number of times the same message appears
+#: errorlight.php:2488
+#, php-format
+msgid "Repeated %s time"
+msgid_plural "Repeated %s times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: errorlight.php:2489
+msgid "See each entry"
+msgstr ""
+
+#: errorlight.php:2494
+msgid "Show the technical text"
+msgstr ""
+
+#: errorlight.php:2501
+msgid "Not identified"
+msgstr ""
+
+#. translators: 1: first row number, 2: last row number, 3: total different messages
+#: errorlight.php:2532
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s different messages"
+msgstr ""
+
+#. translators: 1: first entry number, 2: last entry number, 3: total entries
+#: errorlight.php:2534
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s entries"
+msgstr ""
+
+#: errorlight.php:2547
+msgid "‹ Newer"
+msgstr ""
+
+#: errorlight.php:2548
+msgid "Older ›"
+msgstr ""
+
+#: includes/auto-off.php:21
+msgid "1 hour"
+msgstr ""
+
+#: includes/auto-off.php:22
+msgid "6 hours"
+msgstr ""
+
+#: includes/auto-off.php:23
+msgid "24 hours"
+msgstr ""
+
+#: includes/auto-off.php:24
+msgid "3 days"
+msgstr ""
+
+#: includes/auto-off.php:25
+msgid "7 days"
+msgstr ""
+
+#: includes/auto-off.php:36
+msgid "every day"
+msgstr ""
+
+#: includes/auto-off.php:37
+msgid "every 3 days"
+msgstr ""
+
+#: includes/auto-off.php:38
+msgid "every 7 days"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/auto-off.php:223
+#, php-format
+msgid "[%s] ErrorLight could not turn debug logging off"
+msgstr ""
+
+#. translators: 1: site name, 2: reason, 3: link to the ErrorLight page
+#: includes/auto-off.php:226
+#, php-format
+msgid ""
+"The automatic turn-off of debug logging did not work on %1$s, so logging is still on.\n"
+"\n"
+"%2$s\n"
+"\n"
+"The log can contain private information. Turn logging off here, or edit wp-config.php by hand:\n"
+"%3$s"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/auto-off.php:250
+#, php-format
+msgid "[%s] Debug logging is still on"
+msgstr ""
+
+#. translators: 1: site name, 2: how long logging has been on, e.g. "3 days", 3: link to the ErrorLight page
+#: includes/auto-off.php:253
+#, php-format
+msgid ""
+"Debug logging has been on for %2$s on %1$s.\n"
+"\n"
+"The log can contain private information, so turn it off when you no longer need it. You can do it here:\n"
+"%3$s\n"
+"\n"
+"You asked ErrorLight to remind you about this."
+msgstr ""
+
+#: includes/auto-off.php:271
+msgid "Turn logging off automatically"
+msgstr ""
+
+#: includes/auto-off.php:272
+msgid "After"
+msgstr ""
+
+#: includes/auto-off.php:277
+msgid "Don’t turn it off, remind me"
+msgstr ""
+
+#. translators: %s: site administrator e-mail address
+#: includes/auto-off.php:283
+#, php-format
+msgid "If the automatic turn-off ever fails, ErrorLight sends an e-mail to the site administrator address (%s)."
+msgstr ""
+
+#: includes/auto-off.php:289
+msgid "Remind me"
+msgstr ""
+
+#: includes/auto-off.php:296
+msgid "Send the reminder to"
+msgstr ""
+
+#: includes/auto-off.php:298
+msgid "Logging stays on until you turn it off. ErrorLight only uses this address to send the reminder."
+msgstr ""
+
+#: includes/auto-off.php:319
+msgid "The automatic turn-off could not change wp-config.php, so logging is still on. Turn it off with the button below, or by hand."
+msgstr ""
+
+#. translators: 1: date and time, 2: time left, e.g. "5 hours"
+#: includes/auto-off.php:328
+#, php-format
+msgid "It will turn off automatically on %1$s (in %2$s)."
+msgstr ""
+
+#. translators: 1: reminder interval, e.g. "every 3 days", 2: e-mail address
+#: includes/auto-off.php:338
+#, php-format
+msgid "Logging will stay on. ErrorLight reminds you %1$s at %2$s."
+msgstr ""
+
+#. translators: %s: date and time of the next reminder
+#: includes/auto-off.php:346
+#, php-format
+msgid "Next reminder: %s."
+msgstr ""
+
+#: includes/auto-off.php:354
+msgid "WP-Cron is disabled on this site. The automatic turn-off then happens when someone opens the admin area after the set time, and reminders need your server to run wp-cron.php regularly."
+msgstr ""
+
+#: includes/debug-switch.php:20
+msgid "Debug logging is now on. Remember to turn it off when you are done: logs can contain sensitive data."
+msgstr ""
+
+#: includes/debug-switch.php:24
+msgid "Debug logging is now off."
+msgstr ""
+
+#: includes/debug-switch.php:28
+msgid "Nothing was changed: this site is part of a network, and wp-config.php is shared by every site in it."
+msgstr ""
+
+#: includes/debug-switch.php:32
+msgid "Nothing was changed: tick the confirmation box first."
+msgstr ""
+
+#: includes/debug-switch.php:36
+msgid "Nothing was changed: ErrorLight could not create the folder where the log is saved."
+msgstr ""
+
+#: includes/debug-switch.php:40
+msgid "The excerpt was handed over to your site’s mail system. If it does not arrive, check the spam folder and your site’s e-mail setup."
+msgstr ""
+
+#: includes/debug-switch.php:44
+msgid "The e-mail could not be sent, so nothing was delivered. Most often the site cannot send e-mail: this is normal on a local test site, and on a live site an SMTP plugin or your host’s e-mail settings usually fix it. You can still download the log instead."
+msgstr ""
+
+#: includes/debug-switch.php:48
+msgid "Nothing was sent: enter a valid e-mail address."
+msgstr ""
+
+#: includes/debug-switch.php:52
+msgid "Nothing was sent: tick the confirmation box first."
+msgstr ""
+
+#: includes/debug-switch.php:56
+msgid "Nothing was sent: that log is not available or has nothing to send."
+msgstr ""
+
+#: includes/debug-switch.php:60
+msgid "Nothing was downloaded: that log is not available."
+msgstr ""
+
+#: includes/debug-switch.php:64
+msgid "The log could not be read, so nothing was downloaded. Check its permissions."
+msgstr ""
+
+#: includes/debug-switch.php:68
+msgid "Nothing was changed: enter a valid e-mail address for the reminder, or choose an automatic turn-off time."
+msgstr ""
+
+#: includes/debug-switch.php:72
+msgid "Nothing was changed: wp-config.php is not written in a form ErrorLight recognizes."
+msgstr ""
+
+#: includes/debug-switch.php:76
+msgid "Nothing was changed: ErrorLight could not produce a safe version of wp-config.php."
+msgstr ""
+
+#: includes/debug-switch.php:80
+msgid "Nothing was changed: wp-config.php could not be read."
+msgstr ""
+
+#: includes/debug-switch.php:84
+msgid "Nothing was changed: wp-config.php is not writable."
+msgstr ""
+
+#: includes/debug-switch.php:88
+msgid "Nothing was changed: the new wp-config.php would have a syntax error."
+msgstr ""
+
+#: includes/debug-switch.php:92
+msgid "The new wp-config.php could not be written. The original file was kept."
+msgstr ""
+
+#: includes/debug-switch.php:96
+msgid "The written file did not pass the final check, so the original wp-config.php was restored to how it was."
+msgstr ""
+
+#: includes/debug-switch.php:100
+msgid "The written file did not pass the final check and the original wp-config.php could not be restored with certainty. Please open wp-config.php and check that it is complete; your hosting provider can restore it from a backup."
+msgstr ""
+
+#: includes/debug-switch.php:104
+msgid "Nothing was changed: the log folder can be opened from a web address on your server, so the logs would not be private. Ask your hosting provider to block web access to the uploads/errorlight folder, then try again."
+msgstr ""
+
+#: includes/debug-switch.php:108
+msgid "Nothing was changed, and your site is not at risk. For your safety ErrorLight turns logging on only when it can confirm that the logs cannot be downloaded from the web, and on your server that check could not be completed."
+msgstr ""
+
+#: includes/debug-switch.php:112
+msgid "Nothing was changed: wp-config.php was being changed by another request or had just changed. Please try again."
+msgstr ""
+
+#: includes/debug-switch.php:122
+#: includes/download.php:55
+#: includes/email-excerpt.php:80
+#: includes/log-location.php:315
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/debug-switch.php:215
+msgid "This usually happens when the file is set to read-only, belongs to another user on the server, or your hosting provider locks it for security. Nothing is wrong with your site."
+msgstr ""
+
+#: includes/debug-switch.php:216
+msgid "Who can help:"
+msgstr ""
+
+#: includes/debug-switch.php:217
+msgid "Your hosting provider’s support: they can change the file permissions or add the lines for you."
+msgstr ""
+
+#: includes/debug-switch.php:218
+msgid "The file manager in your hosting control panel, or an SFTP program: open wp-config.php, add the lines above the line “That’s all, stop editing!”, and save."
+msgstr ""
+
+#: includes/debug-switch.php:219
+msgid "The person who manages the site, if it is not you."
+msgstr ""
+
+#: includes/debug-switch.php:229
+msgid "For the button to work, these three lines must be written like this in wp-config.php: one per line, at the top level of the file (not inside an \"if\" block), above the line \"That's all, stop editing!\", and not defined anywhere else in the file."
+msgstr ""
+
+#: includes/debug-switch.php:231
+msgid "This is the \"off\" state. After you fix the file, reload this page: the button will appear."
+msgstr ""
+
+#: includes/debug-switch.php:233
+msgid "Debug logging is on right now. To turn it off by hand, change true to false in the first two lines."
+msgstr ""
+
+#: includes/debug-switch.php:246
+msgid "Find your error - check your logs"
+msgstr ""
+
+#: includes/debug-switch.php:247
+msgid "Use this box to turn logging on easily, and let WordPress write down what goes wrong."
+msgstr ""
+
+#: includes/debug-switch.php:263
+msgid "Logging is on"
+msgstr ""
+
+#: includes/debug-switch.php:263
+msgid "Logging is off"
+msgstr ""
+
+#: includes/debug-switch.php:267
+msgid "WordPress is writing the problems it meets into a log file, and you can read them below. When you are done, turn logging off: a log can contain private information."
+msgstr ""
+
+#: includes/debug-switch.php:268
+msgid "To find out what is going wrong, turn logging on, repeat the action that causes the problem, then come back here to see what was written down."
+msgstr ""
+
+#: includes/debug-switch.php:270
+msgid "This switch only controls the WordPress log (debug.log). The PHP error log belongs to your server: ErrorLight shows it below when it exists, but it cannot turn it on."
+msgstr ""
+
+#: includes/debug-switch.php:274
+msgid "This site is part of a network, and wp-config.php is shared by every site in it, so ErrorLight does not change it from here. To turn logging on or off for the whole network, these lines have to be set by hand:"
+msgstr ""
+
+#: includes/debug-switch.php:285
+msgid "ErrorLight could not read wp-config.php, so it cannot change it. To turn logging on or off, these lines have to be set by hand:"
+msgstr ""
+
+#: includes/debug-switch.php:308
+msgid "Warning: debug logging was already on in wp-config.php before ErrorLight changed it. If you turn it off here, ErrorLight sets it to false."
+msgstr ""
+
+#: includes/debug-switch.php:309
+msgid "Note: debug logging was already on in wp-config.php before ErrorLight first changed it. ErrorLight has set it to false, so it is off now."
+msgstr ""
+
+#: includes/debug-switch.php:314
+msgid "Warning: debug logging was turned on in wp-config.php, not by ErrorLight. If you turn it off here, ErrorLight sets WP_DEBUG and WP_DEBUG_LOG to false in that file."
+msgstr ""
+
+#: includes/debug-switch.php:319
+msgid "wp-config.php is not writable, so ErrorLight cannot change it. To turn logging on or off, these lines have to be set by hand:"
+msgstr ""
+
+#: includes/debug-switch.php:361
+msgid "Yes, change the setting for me (ErrorLight edits wp-config.php, checks it and restores it if anything goes wrong)."
+msgstr ""
+
+#: includes/debug-switch.php:362
+msgid "Turn logging off"
+msgstr ""
+
+#: includes/debug-switch.php:362
+msgid "Turn logging on"
+msgstr ""
+
+#: includes/debug-switch.php:365
+msgid "Technical details"
+msgstr ""
+
+#: includes/debug-switch.php:366
+msgid "After the change, these lines will be in wp-config.php:"
+msgstr ""
+
+#: includes/debug-switch.php:367
+msgid "(no debug lines)"
+msgstr ""
+
+#: includes/debug-switch.php:368
+msgid "WP_DEBUG_DISPLAY is always kept off, so errors are never shown on the pages of your site."
+msgstr ""
+
+#: includes/debug-switch.php:384
+msgid "ErrorLight did not change anything: wp-config.php is not written in a form it can safely edit."
+msgstr ""
+
+#: includes/debug-switch.php:389
+msgid "The file has a PHP syntax error."
+msgstr ""
+
+#. translators: %s: constant name
+#: includes/debug-switch.php:394
+#, php-format
+msgid "%s is defined more than once."
+msgstr ""
+
+#: includes/debug-switch.php:399
+msgid "The line \"That's all, stop editing!\" was not found."
+msgstr ""
+
+#. translators: 1: constant name, 2: line number
+#: includes/debug-switch.php:405
+#, php-format
+msgid "%1$s (line %2$s) is inside a block of code, such as an “if”. ErrorLight cannot know which value would apply, so it does not touch it."
+msgstr ""
+
+#. translators: 1: constant name, 2: line number
+#: includes/debug-switch.php:407
+#, php-format
+msgid "%1$s (line %2$s) is not a plain define() line: for example it follows an “if”, or it only checks whether the constant exists."
+msgstr ""
+
+#. translators: 1: constant name, 2: line number
+#: includes/debug-switch.php:409
+#, php-format
+msgid "%1$s (line %2$s) has a value other than true or false."
+msgstr ""
+
+#. translators: 1: constant name, 2: line number
+#: includes/debug-switch.php:411
+#, php-format
+msgid "%1$s (line %2$s) shares a line with other code."
+msgstr ""
+
+#. translators: 1: constant name, 2: line number
+#: includes/debug-switch.php:413
+#, php-format
+msgid "%1$s (line %2$s) points to a log path that ErrorLight did not create, so it is left as it is."
+msgstr ""
+
+#. translators: 1: constant name, 2: line number
+#: includes/debug-switch.php:415
+#, php-format
+msgid "%1$s (line %2$s) is written in a way ErrorLight does not recognize."
+msgstr ""
+
+#: includes/download.php:130
+msgid "Download this log"
+msgstr ""
+
+#. translators: 1: site name, 2: log name, e.g. "PHP error_log"
+#: includes/email-excerpt.php:112
+#, php-format
+msgid "[%1$s] ErrorLight: excerpt of the %2$s"
+msgstr ""
+
+#. translators: 1: number of lines, 2: log name, 3: site address
+#: includes/email-excerpt.php:118
+#, php-format
+msgid ""
+"This is the end of the %2$s (up to %1$d lines), sent from %3$s with ErrorLight.\n"
+""
+msgstr ""
+
+#: includes/email-excerpt.php:124
+msgid ""
+"Web addresses, e-mail addresses, file paths and IP addresses were replaced with placeholders.\n"
+""
+msgstr ""
+
+#: includes/email-excerpt.php:125
+msgid ""
+"The text is sent as it is in the log: it may contain personal data.\n"
+""
+msgstr ""
+
+#: includes/email-excerpt.php:167
+msgid "Email an excerpt"
+msgstr ""
+
+#. translators: %s: maximum download size, e.g. "50 MB"
+#: includes/email-excerpt.php:180
+#, php-format
+msgid "This log is large: the download contains only its latest part (up to %s)."
+msgstr ""
+
+#: includes/email-excerpt.php:184
+msgid "The file may contain file paths, user names or other personal data. Keep it private and share it only with people you trust."
+msgstr ""
+
+#: includes/email-excerpt.php:199
+msgid "Sending…"
+msgstr ""
+
+#: includes/email-excerpt.php:204
+msgid "Send it to"
+msgstr ""
+
+#: includes/email-excerpt.php:207
+msgid "How much of the log"
+msgstr ""
+
+#. translators: %d: number of lines
+#: includes/email-excerpt.php:215
+#, php-format
+msgid "The last %d line"
+msgid_plural "The last %d lines"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/email-excerpt.php:220
+msgid "Protect my privacy (recommended):"
+msgstr ""
+
+#: includes/email-excerpt.php:220
+msgid "replace web addresses, e-mail addresses, file paths and IP addresses with placeholders, like [email] or [path]."
+msgstr ""
+
+#: includes/email-excerpt.php:221
+msgid "I understand that a log can contain personal data and I want to send this excerpt to this address."
+msgstr ""
+
+#: includes/email-excerpt.php:223
+msgid "Send the excerpt"
+msgstr ""
+
+#: includes/email-excerpt.php:224
+msgid "The address is used only for this message and is not saved. If your site cannot send e-mail, the message will not arrive."
+msgstr ""
+
+#: includes/log-location.php:278
+msgid "Checked: your server refuses to hand out the files in the log folder."
+msgstr ""
+
+#: includes/log-location.php:282
+msgid "Warning: the log folder can be opened from a web address, so anyone who guesses its name could download your logs. Your server probably ignores the protection rules ErrorLight writes. Ask your hosting provider to block access to this folder."
+msgstr ""
+
+#: includes/log-location.php:286
+msgid "ErrorLight could not confirm that the log folder is protected, because the test request from your site to itself did not give a usable answer. This does not mean the folder is exposed: it means the check could not be completed on your server."
+msgstr ""
+
+#: includes/log-location.php:292
+msgid "There is no old debug.log in wp-content."
+msgstr ""
+
+#: includes/log-location.php:296
+msgid "Checked: the old wp-content/debug.log cannot be downloaded from a web address."
+msgstr ""
+
+#: includes/log-location.php:300
+msgid "Warning: the old wp-content/debug.log can be downloaded by anyone who opens its web address. Delete it: the advice below explains how."
+msgstr ""
+
+#: includes/log-location.php:304
+msgid "ErrorLight could not check whether the old wp-content/debug.log can be downloaded."
+msgstr ""
+
+#: includes/log-location.php:348
+msgid "How to check it yourself"
+msgstr ""
+
+#: includes/log-location.php:349
+msgid "Make sure the log exists: it appears in the list of logs above after WordPress writes its first message."
+msgstr ""
+
+#: includes/log-location.php:350
+msgid "Open this address in a private browser window:"
+msgstr ""
+
+#: includes/log-location.php:351
+msgid "A “Forbidden” (403) or “Not found” (404) page means the folder is protected. If you can read the log, turn logging off and ask your hosting provider to block access to this folder."
+msgstr ""
+
+#: includes/log-location.php:371
+msgid "Where your log is saved"
+msgstr ""
+
+#: includes/log-location.php:374
+msgid "In a folder with a secret name inside your uploads folder. ErrorLight writes rules that block web access on Apache and IIS; the check button below tells you whether your server really applies them, and logging is turned on only after that check succeeds."
+msgstr ""
+
+#: includes/log-location.php:377
+msgid "The log is in the usual place, wp-content/debug.log: it is the first address anyone would try. Turn logging off and on again here to save it in ErrorLight’s own folder inside uploads. This works only if ErrorLight can confirm that the folder is private on your server."
+msgstr ""
+
+#: includes/log-location.php:380
+msgid "When you turn logging on, the log is saved in a folder with a secret name inside your uploads folder. ErrorLight turns logging on only if it can confirm that the folder cannot be opened from a web address."
+msgstr ""
+
+#: includes/log-location.php:406
+msgid "Check that my logs cannot be downloaded"
+msgstr ""
+
+#. translators: %s: file size, e.g. "1.2 MB"
+#: includes/log-location.php:417
+#, php-format
+msgid "There is an old debug.log in wp-content (%s). That file name is the first thing people try to download."
+msgstr ""
+
+#: includes/log-location.php:421
+msgid "How to remove it"
+msgstr ""
+
+#: includes/log-location.php:422
+msgid "ErrorLight does not delete files outside its own folder, so we suggest you remove it yourself. This is its location:"
+msgstr ""
+
+#: includes/log-location.php:425
+msgid "If you still need what is in it, download or copy it first."
+msgstr ""
+
+#: includes/log-location.php:426
+msgid "Delete it with the file manager of your hosting control panel (for example cPanel or Plesk), or with an FTP/SFTP program such as FileZilla: open the wp-content folder and delete the file debug.log."
+msgstr ""
+
+#: includes/log-location.php:427
+msgid "If you have SSH access, you can delete it from the command line with the location shown above."
+msgstr ""
+
+#: includes/log-location.php
+msgid "The site did not answer its own test request (no response or timeout)."
+msgstr ""
+
+#: includes/log-location.php
+msgid "The test request was refused with “401 Unauthorized”, for example by a password on the site."
+msgstr ""
+
+#: includes/log-location.php
+msgid "The test request was refused with “403 Forbidden”, for example by a firewall or security service."
+msgstr ""
+
+#: includes/log-location.php
+msgid "The test request got “404 Not found” even for a file that exists, so its address could not be matched to the folder."
+msgstr ""
+
+#: includes/log-location.php
+msgid "The test request got an answer that could not be matched to the test file."
+msgstr ""
+
+#: includes/log-location.php
+msgid "ErrorLight could not write its temporary test file in the uploads folder."
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "The “Turn logging on” button is not available right now. Logs can contain private data, so ErrorLight enables logging only after it has confirmed that the log folder cannot be opened from a web address. Nothing was changed."
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "What ErrorLight saw:"
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "This depends on how your server is set up, and it can usually be fixed:"
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "Ask your hosting provider to allow your site to send requests to its own address (many hosts block them), or to block web access to the uploads/errorlight folder. You can copy the message below."
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "If the site is behind a password, a firewall or a security service, allow requests from the server itself. WordPress reports the same problem in Tools → Site Health."
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "When it is done, press “Check again”: if the check succeeds, the button comes back."
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "Message for your hosting provider"
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "Hello, a WordPress plugin (ErrorLight) needs two things on my site:\n1. Requests from the server to my own site address (loopback HTTP requests) must be allowed.\n2. Web access to the folder wp-content/uploads/errorlight/ and all its subfolders must be denied (for example \"deny all\" in the server configuration).\nCould you check or enable them? Thank you."
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "Check again"
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "Or turn it on by hand"
+msgstr ""
+
+#: includes/debug-switch.php
+msgid "You can add these lines to wp-config.php yourself, above the line “That’s all, stop editing!”. Without the protected folder, WordPress saves the log in wp-content/debug.log, which is the first address anyone would try: turn logging off as soon as you are done."
+msgstr ""
